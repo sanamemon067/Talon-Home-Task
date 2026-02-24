@@ -80,7 +80,7 @@ npm -v
 ### 2. Clone the Repository
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/sanamemon067/Talon-Home-Task.git
 cd Talon-Home-Task
 ```
 
